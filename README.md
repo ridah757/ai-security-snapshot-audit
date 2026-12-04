@@ -6,55 +6,83 @@
 
 ## Executive Summary
 
-This audit examines the security risks of an AI Customer Support Assistant. The system uses a Large Language Model (LLM) to answer customer questions. Its main purpose is to provide fast and accurate customer support while protecting sensitive information.
+This project evaluates the security of an AI Customer Support Assistant. The system uses a Large Language Model (LLM) to answer customer questions using company knowledge resources.
 
-The overall risk rating is Moderate. Prompt injection is the highest identified security risk.
+Its purpose is to provide faster customer support, reduce support costs, and protect sensitive information. The overall risk rating is Moderate.
+
+---
 
 ## System Overview
 
-The AI assistant uses the following data sources:
+| Component | Description |
+|---|---|
+| AI Model | GPT-Based Large Language Model |
+| Users | Customers and Support Agents |
+| Data Sources | FAQ Database, Product Catalog, Customer Questions |
+| Output | Customer Support Responses |
 
-- Company FAQ Database
-- Product Catalog
-- Customer Questions
-
-The system helps reduce customer waiting times, improve customer service, and reduce employee workload.
+---
 
 ## Threat Matrix
 
-| Threat | Risk Level | Potential Impact |
+| Threat | Risk Level | Mitigation |
 |---|---|---|
-| Prompt Injection | High | Manipulation of AI responses |
-| Data Disclosure | Medium | Exposure of sensitive information |
-| Data Poisoning | Medium | Incorrect or misleading responses |
-| Service Disruption | Low | Temporary loss of service |
+| Prompt Injection | High | Input Validation |
+| Data Disclosure | Medium | Output Monitoring |
+| Data Poisoning | Medium | Data Source Review |
 
-## Security Risk Dashboard
+Prompt injection is the highest identified security risk.
 
-| Category | Risk Rating |
-|---|---|
-| Overall Risk | Moderate |
-| Confidentiality | Medium |
-| Integrity | Medium |
-| Availability | Low |
+---
 
 ## Security Controls
 
-The following controls are recommended for the system:
+### Control 1
+Input Validation
 
-- Input Validation: Filter suspicious and malicious customer inputs.
-- Output Monitoring: Check AI responses for harmful or sensitive content.
-- Access Control: Restrict access to authorized information.
-- Audit Logging: Record system activity to identify security incidents.
+### Control 2
+Output Monitoring
 
-## Audit Conclusion
+### Control 3
+Access Controls
 
-The AI Customer Support Assistant can improve customer service, but it also introduces security risks. Prompt injection is the main concern because attackers may attempt to manipulate the system.
+### Control 4
+Audit Logging
 
-I recommend improving prompt filtering, expanding monitoring coverage, conducting regular security reviews, and strengthening governance documentation.
+These controls are assumed for the hypothetical audit scenario. Their effectiveness has not been tested on a deployed system.
 
-The final estimated risk rating is Moderate. This assessment is based on the provided hypothetical scenario rather than testing a deployed system.
+---
+
+## Risk Assessment
+
+| Area | Rating |
+|---|---|
+| Confidentiality | Medium |
+| Integrity | Medium |
+| Availability | Low |
+| Overall Risk | Moderate |
+
+---
+
+## Recommendations
+
+1. Improve prompt filtering capabilities.
+2. Expand logging and monitoring coverage.
+3. Conduct regular security reviews.
+4. Strengthen AI governance controls.
+
+---
 
 ## AI Use Disclosure
 
 AI-assisted tools were used to support the development of this project. All outputs were reviewed, validated, and edited by the student prior to submission. The student accepts responsibility for the accuracy and completeness of the final deliverables.
+
+---
+
+## Conclusion
+
+The AI Customer Support Assistant provides useful business benefits but has a moderate security risk profile. Additional monitoring, prompt filtering, and governance controls are recommended to improve security and reliability.
+
+## Conclusion
+
+The AI Customer Support Assistant provides useful business benefits but has a moderate security risk profile. Additional monitoring, prompt filtering, and governance controls are recommended to improve security and reliability.
