@@ -1,0 +1,25 @@
+name: Repository Validation
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Verify README Exists
+        run: test -f README.md
+
+      - name: Verify AI-BOM Exists
+        run: test -f ai_bom.json
+
+      - name: Validate JSON
+        run: python -m json.tool ai_bom.json
+
+      - name: Success
+        run: echo "Repository validation passed."
